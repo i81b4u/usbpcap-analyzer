@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usbpcap-analyzer"
+version = "0.1.0"
+description = "Offline USB capture inventory and raw transfer inspection"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+usbpcap-analyzer = "usbpcap_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
